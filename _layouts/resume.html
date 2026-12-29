@@ -184,7 +184,7 @@
         {%- elsif section.type == "courses" %}
         <section>
           <h2>Courses &amp; Certifications</h2>
-          <div class="content">
+          <div class="content compact">
             {%- for course in resume.courses %}
             <p>{{ course }}</p>
             {%- endfor %}
@@ -237,22 +237,24 @@
         <h2>{{ category.category }}</h2>
         {%- assign total = category.items.size %}
         {%- assign last_idx = total | minus: 1 %}
-        {%- assign last_row_start = last_idx | divided_by: 3 | times: 3 %}
+        {%- assign per_row = category.columns | default: 3 %}
+        {%- assign row_end = per_row | minus: 1 %}
+        {%- assign last_row_start = last_idx | divided_by: per_row | times: per_row %}
         {%- for item in category.items %}
         {%- assign idx = forloop.index0 %}
-        {%- assign mod = idx | modulo: 3 %}
+        {%- assign mod = idx | modulo: per_row %}
         {%- if mod == 0 %}<div class="flex-grid">{% endif %}
         {%- assign in_last_row = false %}
         {%- if idx >= last_row_start %}{% assign in_last_row = true %}{% endif %}
         <div class="col{% if in_last_row %} pb-0{% endif %}">
           {%- if item.image -%}
-          <img{% if item.large %} class="img-64"{% endif %} src="{{ item.image }}" alt="{{ item.text }}" />
+          <img{% if item.large %} class="img-64"{% elsif item.medium %} class="img-48"{% endif %} src="{{ item.image }}" alt="{{ item.text }}" />
           {%- elsif item.icon -%}
           <img src="/assets/img/skills/{{ item.icon }}-{{ item.icon_variant | default: 'original' }}.svg" alt="{{ item.text | downcase }}" />
           {%- endif -%}
           {{ item.text }}
         </div>
-        {%- if mod == 2 or forloop.last %}</div>{% endif %}
+        {%- if mod == row_end or forloop.last %}</div>{% endif %}
         {%- endfor %}
       </div>
       {%- endfor %}
