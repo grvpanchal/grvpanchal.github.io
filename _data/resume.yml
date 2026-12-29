@@ -67,9 +67,12 @@ resume_skills:
       - { text: Claude Code, image: /assets/img/claude-code.svg }
 
   - category: Certified
+    columns: 2
     items:
-      - { text: Solutions Architect, image: /assets/img/awssa.png, large: true }
-      - { text: MCSA, image: /assets/img/mcsa.png, large: true }
+      - { text: Claude Certified Architect, image: /assets/img/claude-architect.png, medium: true }
+      - { text: IBM AI Ladder, image: /assets/img/ibm-ai-ladder.png, medium: true }
+      - { text: Solutions Architect, image: /assets/img/awssa.png, medium: true }
+      - { text: MCSA, image: /assets/img/mcsa.png, medium: true }
 
 # ===========================================================================
 # Aside: languages (page 2)
@@ -384,7 +387,9 @@ education:
 # Main: courses & certifications (page 4)
 # ===========================================================================
 courses:
-  - PMP Project Management Foundations (2025)
+  - Claude Certified Architect – Foundations (2026)
+  - "IBM AI Ladder: Deploying AI in your Enterprise (2026)"
+  - Project Management Foundations, LinkedIn Learning (2025)
   - AWS Certified Solutions Architect – Associate Level (2017)
   - Microsoft Certified System Administrator Messaging (2010)
   - "Jetking: Networking and Linux Server Deployment (2010)"

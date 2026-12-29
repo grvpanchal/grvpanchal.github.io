@@ -71,6 +71,10 @@ page>.wrapper>.content-side>header {
     width: 64px;
 }
 
+.col img.img-48 {
+    width: 48px;
+}
+
 .fa,
 .info address {
     font-size: 12px;
@@ -114,6 +118,11 @@ page>.wrapper>aside>.content {
     margin-bottom: 32px;
 }
 
+/* Keep a full sidebar from pushing the page footer down. */
+page>.wrapper>aside>.content:last-child {
+    margin-bottom: 0;
+}
+
 page>.wrapper>.content-side>main>section .content::before {
     content: ' ';
     position: absolute;
@@ -128,6 +137,10 @@ page>.wrapper>.content-side>main>section .content::before {
 page>.wrapper>.content-side>main>section .content {
     position: relative;
     margin-left: 30px;
+}
+
+section>.content.compact p {
+    margin: 3px 0;
 }
 
 section>.content ul {
