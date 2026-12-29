@@ -40,6 +40,10 @@
     - { text: Composer, image: /assets/img/composer.png }
 
 - category: Certified
+  # Newest first. Claude Certified Architect expires Dec 2027.
   items:
+    - { text: Claude Certified Architect, image: /assets/img/claude-architect.png }
+    - { text: IBM AI Ladder, image: /assets/img/ibm-ai-ladder.png }
+    - { text: Project Management Foundations, icon: linkedin }
     - { text: Solutions Architect, image: /assets/img/awssa.png }
     - { text: MCSA, image: /assets/img/mcsa.png }
